@@ -1,0 +1,29 @@
+{
+  "name": "crush-timer-animation",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion bundle",
+    "still": "remotion still CrushTimer",
+    "render": "remotion render CrushTimer out/crush-timer.mp4",
+    "tsc": "tsc"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.549",
+    "@remotion/cli": "^4.0.549",
+    "@remotion/google-fonts": "^4.0.549",
+    "@remotion/media-utils": "^4.0.549",
+    "@remotion/motion-blur": "^4.0.549",
+    "@remotion/noise": "^4.0.549",
+    "@remotion/paths": "^4.0.549",
+    "@remotion/renderer": "^4.0.549",
+    "@remotion/shapes": "^4.0.549",
+    "@remotion/transitions": "^4.0.549",
+    "@types/react": "^19.3.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549",
+    "typescript": "^7.0.2"
+  }
+}
